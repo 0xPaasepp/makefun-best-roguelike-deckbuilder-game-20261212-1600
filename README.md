@@ -1,5 +1,9 @@
 # GLOAMWARDEN — Deck of the Hollow Crown
 
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/0xPaasepp/makefun-best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/0xPaasepp/makefun-best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
 A complete roguelike deckbuilder in static files. You are the Warden of a
 drowned observatory-library; your deck is bound pages, your energy is Ink,
 your block is Ward. Climb thirteen floors of branching rooms — combat,
@@ -51,3 +55,7 @@ status or relic icon to read it.
 node shots.mjs                                   # retake screenshots
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # build the dossier
 ```
+
+---
+
+Entered on [make.fun](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600).
